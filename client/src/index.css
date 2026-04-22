@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 244 76% 59%; /* Indigo 500 */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 262 83% 58%; /* Violet 500 */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 346 87% 60%; /* Rose 500 */
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 158 82% 39%; /* Emerald 500 */
+    --success-foreground: 210 40% 98%;
+
+    --warning: 45 93% 50%; /* Amber 500 */
+    --warning-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 244 76% 59%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%; /* Deep Navy */
+    --foreground: 210 40% 98%; /* Slate-100 */
+
+    --card: 215 28% 17%; /* Slate-800 / 1E293B */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 244 86% 65%; /* Indigo 400 */
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 262 83% 65%; /* Violet 400 */
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 346 87% 60%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --success: 158 82% 39%;
+    --success-foreground: 222.2 47.4% 11.2%;
+
+    --warning: 45 93% 50%;
+    --warning-foreground: 222.2 47.4% 11.2%;
+
+    --border: 217.2 32.6% 17.5%; /* 334155 */
+    --input: 217.2 32.6% 17.5%;
+    --ring: 244 86% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .glass-card {
+    @apply bg-white border-2 border-slate-200 shadow-[0_8px_30px_rgb(0,0,0,0.06)] rounded-xl dark:bg-slate-900/90 dark:border-slate-800 dark:shadow-[0_8px_30px_rgb(0,0,0,0.3)];
+  }
+  
+  .dark .glass-card-border {
+    @apply border border-indigo-500/20 shadow-[0_0_15px_rgba(99,102,241,0.1)];
+  }
+}
